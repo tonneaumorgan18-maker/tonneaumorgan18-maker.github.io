@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.tonneaumorgan18_maker.quotaguard",
+    "sha256_cert_fingerprints": ["A8:8D:61:A1:87:BB:AB:F8:CA:A3:FA:CF:CB:58:19:B1:69:EB:13:14:11:1C:56:5A:60:87:A9:09:36:6E:B5:1D"]
+  }
+}]
